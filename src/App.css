@@ -1,0 +1,127 @@
+/* Background */
+body, #root {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  font-family: "Inter", Arial, sans-serif;
+}
+
+/* Wrapper */
+.translator-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* Card */
+.translator-card {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 24px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+  width: 420px;
+  text-align: center;
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+/* Title */
+.title {
+  margin-bottom: 20px;
+  font-size: 24px;
+  font-weight: 700;
+  color: #333;
+}
+
+/* Textarea */
+.translator-card textarea {
+  width: 100%;
+  height: 120px;
+  padding: 14px;
+  border: none;
+  border-radius: 16px;
+  background: #f8f9fb;
+  font-size: 15px;
+  outline: none;
+  resize: none;
+  transition: all 0.3s ease;
+}
+
+.translator-card textarea:focus {
+  background: #eef1ff;
+  box-shadow: 0 0 0 3px #a5b4fc;
+}
+
+/* Controls */
+.controls {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 16px;
+  gap: 12px;
+}
+
+/* Select */
+.controls select {
+  flex: 1;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid #e0e0e0;
+  font-size: 14px;
+  outline: none;
+  background: #f8f9fb;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.controls select:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 0 2px #a5b4fc;
+}
+
+/* Button */
+.controls button {
+  flex: 1;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  padding: 10px 0;
+  border: none;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, opacity 0.3s;
+}
+
+.controls button:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+/* Output */
+.output {
+  margin-top: 18px;
+  padding: 14px;
+  background: #f1f5f9;
+  border-radius: 14px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #333;
+  text-align: left;
+  min-height: 40px;
+}
+
+/* Loading text */
+.loading {
+  margin-top: 18px;
+  font-style: italic;
+  color: #555;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
